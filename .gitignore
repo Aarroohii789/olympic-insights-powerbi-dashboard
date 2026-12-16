@@ -1,0 +1,16 @@
+# Power BI
+*.pbix
+*.pbit
+
+# Data
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+~$*
