@@ -1,82 +1,70 @@
 # Olympic Insights — Power BI Dashboard
 
-A multi-page **Power BI** dashboard project analysing historical Olympic data to uncover athlete performance, country-wise medal trends, sport dominance, and demographic patterns.
+A Power BI dashboard project that turns Olympic Games data into clear, decision-ready insights on athlete participation, medal performance, and event trends.
 
-> This repository contains the dashboard report (PDF) submitted for the milestone project. The `.pbix` source file is not included per submission guidelines.
+## Business problem
 
-## Problem statement
+The Olympic Games dataset contains rich information, but it is difficult for stakeholders to quickly answer:
 
-The International Olympic Committee (IOC) needs advanced insights into athlete performance, country-wise medal trends, and sport-specific dominance across Olympic Games. Using historical Olympic data, this project builds analytical views to track achievements, evaluate performance KPIs, and support strategic planning and athlete development.
+- How are medals distributed across countries and athletes?
+- Which sports/events drive the most participation and wins?
+- What trends exist by gender, age, and season over time?
+- Where should training/strategy focus for better performance?
 
-## Dashboard overview (6 pages)
+This dashboard makes those answers easy to explore in one place.
 
-### Page 1 — Global Medal Overview
-- **KPIs:** Total Medals Awarded, Total Countries Participated
-- Top 10 countries by total medals
-- Medal trends over the years
-- Year-wise total events held
+## Dashboard pages (6)
 
-### Page 2 — Country Insights
-- **KPIs:** Total Athletes Represented, Total Medals Won, Medal Efficiency (Medals per 100 Athletes)
-- Medal distribution (Gold, Silver, Bronze)
-- Year-wise medal count for country
-- Best performing sports by country
+1. **Project Introduction** — project purpose, scope, and navigation.
+2. **Basic Information** — overall participation and event overview.
+3. **Overall Analysis** — medals and performance by country/sport.
+4. **Athlete-wise Analysis** — athlete-level performance and comparisons.
+5. **Country-wise Analysis** — country rankings and medal distribution.
+6. **Key Insights & Conclusion** — takeaways and recommendations.
 
-### Page 3 — Athlete Spotlight
-- **KPIs:** Total Athletes, Medal-Winning Athletes vs Total Athletes
-- Top 10 athletes by total medals
-- Most participated athletes (Olympic appearances)
-- Athlete age distribution at medal wins
-- Gender distribution of medal winners
+Full page details: [`docs/dashboard-pages.md`](docs/dashboard-pages.md)
 
-### Page 4 — Sport & Event Analysis
-- **KPIs:** Total Sports/Events
-- Events added per year
-- Top sports by medals awarded
-- Country dominance in sports
-- Sport-wise athlete participation
-- Sport-wise medal trends over time
+## KPIs tracked
 
-### Page 5 — Host Country Analysis
-- **KPIs:** Total Olympics hosted per country
-- Medal count as host vs non-host
-- Host country medal trend
-- Events conducted in host Olympics
+- Total Athletes
+- Total Medals (Gold / Silver / Bronze)
+- Total Countries / Teams
+- Total Sports / Events
+- Medal distribution by gender, season, country, and sport
 
-### Page 6 — Gender & Demographics
-- Male vs female athlete count over years
-- Gender-wise medal distribution
-- Youngest & oldest medal winners
-- Average age of participants by year
-- Participation by age group
+## Dashboard preview
 
-## Key insights (from the dashboard)
+![Dashboard page 1](images/dashboard-page-1.png)
+![Dashboard page 2](images/dashboard-page-2.png)
+![Dashboard page 3](images/dashboard-page-3.png)
+![Dashboard page 4](images/dashboard-page-4.png)
+![Dashboard page 5](images/dashboard-page-5.png)
+![Dashboard page 6](images/dashboard-page-6.png)
 
-- **21K** total medals awarded across **154** participating countries.
-- **156K** athletes represented, with **32K** medal-winning athletes.
-- **Medal efficiency:** 28.7 medals per 100 athletes (overall KPI view).
-- Top medal countries include the **United States, Soviet Union, Germany, Great Britain, France, Italy, China, Sweden, and Japan**.
-- Top sports by medals/participation include **Athletics, Swimming, Rowing, Artistic Gymnastics, Football, Ice Hockey, Fencing, Hockey, Wrestling, Sailing, Boxing, and Shooting**.
-- Medal winners by gender: ~**69.9% Male** and ~**30.1% Female** (historical aggregate).
-- Age insights: youngest medal winner **11**, oldest **73**; age groups analysed include Under 18, 18-24, 25-30, 31-36, 37+.
-- Frequent host countries visible: **USA, France, Italy, Great Britain, Germany, Japan, Australia**.
+## Key insights (examples)
+
+- Medal counts are concentrated among a small set of top-performing countries.
+- Participation and medal trends vary noticeably by sport and season (Summer vs Winter).
+- Athlete demographics (age/gender) show distinct patterns across events.
+
+> See the dashboard/report for the full visuals and exact numbers.
 
 ## Tools & skills
 
-- **Power BI Desktop** (data modelling, DAX measures, interactive visuals)
-- Dashboard design & navigation (multi-page report)
-- KPI definition and performance analysis
-- Trend, ranking, distribution, and demographic analysis
-- Data storytelling for stakeholders
+- **Power BI** (data modeling, DAX measures, interactive visuals)
+- **Data cleaning & transformation** (Power Query)
+- **Dashboard design** (KPIs, slicers, drill-down analysis)
+- **Data storytelling** for business decisions
 
 ## Repository contents
 
 ```text
 .
 ├── dashboard/
-│   └── Olympic-Insights-PowerBI-Dashboard.pdf   # Exported dashboard report
+│   └── Olympic-Insights-PowerBI-Dashboard.pdf   # Exported dashboard (viewable)
+├── images/                                       # Dashboard screenshots
 ├── docs/
-│   └── dashboard-pages.md                        # Page-by-page KPI/visual summary
+│   └── dashboard-pages.md                        # Page-by-page breakdown
 ├── README.md
 ├── LICENSE
 └── .gitignore
@@ -84,7 +72,13 @@ The International Olympic Committee (IOC) needs advanced insights into athlete p
 
 ## How to view
 
-Open [`dashboard/Olympic-Insights-PowerBI-Dashboard.pdf`](dashboard/Olympic-Insights-PowerBI-Dashboard.pdf) to view the dashboard pages.
+- **Quick view:** open [`dashboard/Olympic-Insights-PowerBI-Dashboard.pdf`](dashboard/Olympic-Insights-PowerBI-Dashboard.pdf)
+- **Screenshots:** see the images above / the `images/` folder
+- **Note:** The `.pbix` source file is not included (per submission guideline).
+
+## Dataset
+
+Based on the provided Olympic Games dataset (e.g., `Olympic Games.zip`). Raw data is not included in this repository.
 
 ## Author
 
