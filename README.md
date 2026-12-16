@@ -2,6 +2,8 @@
 
 A Power BI dashboard that turns Olympic Games data into decision-ready insights on athlete participation, medal performance, and event trends.
 
+**Quick review:** [Dashboard PDF](dashboard/Olympic-Insights-PowerBI-Dashboard.pdf) · [PBIX download](https://github.com/Aarroohii789/olympic-insights-powerbi-dashboard/releases/download/pbix-v1/Olympic-Insights-Dashboard.pbix) · [Page details](docs/dashboard-pages.md)
+
 ## Dashboard pages
 
 1. **Project Introduction** — purpose and navigation
@@ -33,12 +35,6 @@ A Power BI dashboard that turns Olympic Games data into decision-ready insights 
 - Power BI (data modeling, DAX, interactive visuals)
 - Power Query (cleaning & transformation)
 - Dashboard design and data storytelling
-
-## Files
-
-- PBIX (source): [Olympic-Insights-Dashboard.pbix](https://github.com/Aarroohii789/olympic-insights-powerbi-dashboard/releases/download/pbix-v1/Olympic-Insights-Dashboard.pbix) *(release asset)*
-- PDF: [`dashboard/Olympic-Insights-PowerBI-Dashboard.pdf`](dashboard/Olympic-Insights-PowerBI-Dashboard.pdf)
-- Page details: [`docs/dashboard-pages.md`](docs/dashboard-pages.md)
 
 ## Author
 
