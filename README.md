@@ -34,11 +34,11 @@ A Power BI dashboard that turns Olympic Games data into decision-ready insights 
 - Power Query (cleaning & transformation)
 - Dashboard design and data storytelling
 
-## View
+## Files
 
+- PBIX (source): [Olympic-Insights-Dashboard.pbix](https://github.com/Aarroohii789/olympic-insights-powerbi-dashboard/releases/download/pbix-v1/Olympic-Insights-Dashboard.pbix) *(release asset)*
 - PDF: [`dashboard/Olympic-Insights-PowerBI-Dashboard.pdf`](dashboard/Olympic-Insights-PowerBI-Dashboard.pdf)
 - Page details: [`docs/dashboard-pages.md`](docs/dashboard-pages.md)
-- `.pbix` not included (per submission guideline).
 
 ## Author
 
